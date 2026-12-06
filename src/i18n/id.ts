@@ -125,6 +125,7 @@ export const id = {
     loading: 'Membuat acakan…',
     touchHint: 'Di HP: sentuh dan tahan angka ini.',
     keepHolding: 'Tahan terus…',
+    screenOn: 'Layar tetap menyala selama di halaman ini',
     release: 'Lepas untuk mulai!',
     best: 'Terbaik',
     mean: 'Rata-rata',

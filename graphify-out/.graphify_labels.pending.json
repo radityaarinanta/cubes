@@ -3,7 +3,8 @@
   "1": "sections.ts",
   "2": "compilerOptions",
   "3": "compilerOptions",
-  "5": "gen-f2l.ts",
+  "4": "CfopStagePage.tsx",
+  "5": "beginner.test.ts",
   "6": ".oxlintrc.json",
   "7": "cube.ts",
   "8": "React + TypeScript + Vite",
@@ -12,6 +13,6 @@
   "11": ".claude/CLAUDE.md",
   "12": "vercel.json",
   "13": "useI18n",
-  "14": "beginner.test.ts",
+  "14": "cube.ts",
   "15": "TimerPage.tsx"
 }

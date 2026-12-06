@@ -128,6 +128,7 @@ export const en: typeof id = {
     loading: 'Generating scramble…',
     touchHint: 'On a phone: touch and hold the numbers.',
     keepHolding: 'Keep holding…',
+    screenOn: 'Screen stays on while you are on this page',
     release: 'Release to start!',
     best: 'Best',
     mean: 'Mean',

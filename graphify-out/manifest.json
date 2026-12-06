@@ -42,15 +42,15 @@
     "semantic_hash": ""
   },
   "src/i18n/en.ts": {
-    "mtime": 1796547720.3990974,
-    "seen": 1796547760.6289954,
-    "ast_hash": "af471a4131d3b7ce21159af9bc30e47b",
+    "mtime": 1796551757.4894638,
+    "seen": 1796551811.5401418,
+    "ast_hash": "f8241151a583820d77a0e0d64e022d6e",
     "semantic_hash": ""
   },
   "src/i18n/id.ts": {
-    "mtime": 1796547720.3990974,
-    "seen": 1796547760.6289954,
-    "ast_hash": "38238100974e2ea44ac55f0180324e56",
+    "mtime": 1796551757.4884894,
+    "seen": 1796551811.5401418,
+    "ast_hash": "045d9c316efadb7d0acf61832249dc82",
     "semantic_hash": ""
   },
   "src/index.css": {
@@ -84,9 +84,9 @@
     "semantic_hash": ""
   },
   "src/pages/TimerPage.tsx": {
-    "mtime": 1796550457.1349053,
-    "seen": 1796550536.4693081,
-    "ast_hash": "314d4579b29353a34119ec86f1807bb4",
+    "mtime": 1796551757.4871612,
+    "seen": 1796551811.5401418,
+    "ast_hash": "bb7c155faab179e9989d781091cde9c8",
     "semantic_hash": ""
   },
   "tsconfig.app.json": {
@@ -411,6 +411,12 @@
     "mtime": 1796547674.40013,
     "seen": 1796547760.6289954,
     "ast_hash": "6dd51cc03fd5cba87dbc28bfb9bdd8e5",
+    "semantic_hash": ""
+  },
+  "src/lib/useWakeLock.ts": {
+    "mtime": 1796551745.0512943,
+    "seen": 1796551811.5401418,
+    "ast_hash": "3bb49ff7f86b435427dc0925b08f8b67",
     "semantic_hash": ""
   },
   "package-lock.json": {

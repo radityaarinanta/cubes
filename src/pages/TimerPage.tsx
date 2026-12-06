@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader.tsx'
 import { useI18n } from '../i18n/context.ts'
 import { newScramble } from '../lib/scramble.ts'
 import { accentOf } from '../lib/sections.ts'
+import { useWakeLock } from '../lib/useWakeLock.ts'
 import { averageOf, best, formatSolve, formatTime, mean, type Penalty, type Solve } from '../lib/timer.ts'
 
 const STORAGE_KEY = 'cubes.solves'
@@ -25,6 +26,7 @@ export default function TimerPage() {
   const [scramble, setScramble] = useState<string | null>(null)
   const [phase, setPhase] = useState<Phase>('idle')
   const [elapsed, setElapsed] = useState(0)
+  const screenOn = useWakeLock() // HP tidak mati sendiri selama di halaman timer
 
   const phaseRef = useRef<Phase>('idle')
   const startRef = useRef(0)
@@ -181,6 +183,9 @@ export default function TimerPage() {
           <p className={`mt-4 text-slate-500 ${running ? 'invisible' : ''}`}>
             {phase === 'ready' ? t.timer.release : phase === 'holding' ? t.timer.keepHolding : t.timer.touchHint}
           </p>
+          {screenOn && (
+            <p className={`mt-1 text-xs text-slate-400 ${running ? 'invisible' : ''}`}>🔆 {t.timer.screenOn}</p>
+          )}
           {showLast && (
             <div className="mt-4 flex justify-center gap-2" onPointerDown={(e) => e.stopPropagation()}>
               {(['none', '+2', 'dnf'] as const).map((p) => (
