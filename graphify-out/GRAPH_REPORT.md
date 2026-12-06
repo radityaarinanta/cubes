@@ -1,14 +1,19 @@
 # Graph Report - cubes  (2026-12-06)
 
 ## Corpus Check
-- 66 files · ~20,634 words
+- 66 files · ~21,020 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
 
 ## Summary
-- 359 nodes · 817 edges · 15 communities (11 shown, 4 thin omitted)
+- 359 nodes · 818 edges · 15 communities (11 shown, 4 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 11 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `4d081893`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
 - package.json
@@ -29,15 +34,15 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `useI18n()` - 27 edges
-2. `TimerPage()` - 19 edges
-3. `applyAlg()` - 19 edges
+2. `applyAlg()` - 19 edges
+3. `TimerPage()` - 19 edges
 4. `compilerOptions` - 18 edges
 5. `caseState()` - 16 edges
 6. `solvedCube()` - 15 edges
 7. `compilerOptions` - 15 edges
-8. `react-router-dom` - 14 edges
-9. `accentOf()` - 13 edges
-10. `react` - 13 edges
+8. `react` - 14 edges
+9. `react-router-dom` - 14 edges
+10. `accentOf()` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `entries` --calls--> `caseState()`  [EXTRACTED]
@@ -111,11 +116,11 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `package.json` be split into smaller, more focused modules?**
   _Cohesion score 0.06666666666666667 - nodes in this community are weakly interconnected._
 - **Why does `react` connect `sections.ts` to `package.json`, `TimerPage.tsx`, `useI18n`, `cube.ts`?**
-  _High betweenness centrality (0.071) - this node is a cross-community bridge._
+  _High betweenness centrality (0.079) - this node is a cross-community bridge._
 - **Should `sections.ts` be split into smaller, more focused modules?**
-  _Cohesion score 0.08417508417508418 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08484848484848485 - nodes in this community are weakly interconnected._
 - **Why does `react-router-dom` connect `sections.ts` to `package.json`, `useI18n`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
+  _High betweenness centrality (0.047) - this node is a cross-community bridge._
 - **Should `compilerOptions` be split into smaller, more focused modules?**
   _Cohesion score 0.1 - nodes in this community are weakly interconnected._
 - **Should `compilerOptions` be split into smaller, more focused modules?**

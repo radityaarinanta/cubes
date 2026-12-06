@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "src/components/Layout.tsx": {
-    "mtime": 1796549935.15169,
-    "seen": 1796549964.2175508,
-    "ast_hash": "64071a878515212b94526920c91f5672",
+    "mtime": 1796550180.5352259,
+    "seen": 1796550308.6197498,
+    "ast_hash": "9937c5549c9d38b7ac8ea71202cc0171",
     "semantic_hash": ""
   },
   "src/i18n/I18nProvider.tsx": {
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "src/index.css": {
-    "mtime": 1796549935.1609814,
-    "seen": 1796549964.2175508,
-    "ast_hash": "6b8b017d09fca3a58603ad22b345534a",
+    "mtime": 1796550246.6935358,
+    "seen": 1796550308.6197498,
+    "ast_hash": "6334f37e4d944eb13b1b51ce4febfbf0",
     "semantic_hash": ""
   },
   "src/lib/setup.test.ts": {
@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "src/components/SideNav.tsx": {
-    "mtime": 1796548636.7841325,
-    "seen": 1796548674.343823,
-    "ast_hash": "5b98d09d38308f7a88c1d06d3544dcb2",
+    "mtime": 1796550268.978285,
+    "seen": 1796550308.6197498,
+    "ast_hash": "5f2f80eaabe9a7b56534ce5309679dda",
     "semantic_hash": ""
   },
   "src/components/AlgCard.tsx": {

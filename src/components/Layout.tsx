@@ -1,4 +1,5 @@
-import { NavLink, Outlet } from 'react-router-dom'
+import { useEffect, useRef } from 'react'
+import { NavLink, Outlet, useLocation } from 'react-router-dom'
 import { useI18n } from '../i18n/context.ts'
 import { sections } from '../lib/sections.ts'
 import { useTheme } from '../lib/theme.ts'
@@ -10,6 +11,20 @@ const stripe = ['bg-cube-red', 'bg-cube-orange', 'bg-cube-yellow', 'bg-cube-gree
 export default function Layout() {
   const { t, lang, setLang } = useI18n()
   const { dark, toggle } = useTheme()
+  const { pathname } = useLocation()
+  const header = useRef<HTMLElement>(null)
+
+  // Pindah halaman → mulai dari atas (membuka jendela 3D lewat ?case= tidak ikut).
+  useEffect(() => window.scrollTo(0, 0), [pathname])
+
+  // Tinggi header disimpan di --header-h, supaya elemen lain bisa menempel tepat di bawahnya.
+  useEffect(() => {
+    const el = header.current!
+    const update = () => document.documentElement.style.setProperty('--header-h', `${el.offsetHeight}px`)
+    const observer = new ResizeObserver(update)
+    observer.observe(el)
+    return () => observer.disconnect()
+  }, [])
 
   const buttonClass =
     'rounded-full bg-white px-3 py-1.5 text-sm font-bold shadow-sm ring-1 ring-slate-200 hover:ring-slate-400 dark:bg-slate-800 dark:ring-slate-700 dark:hover:ring-slate-500'
@@ -32,7 +47,7 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen overflow-x-clip">
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
+      <header ref={header} className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
         <nav className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-3">
           <NavLink to="/" className="mr-4 flex items-center gap-2 text-xl font-extrabold">
             <Logo />

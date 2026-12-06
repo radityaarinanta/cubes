@@ -6,6 +6,7 @@
 
 /* Palet: enam warna stiker cube, dipakai sebagai aksen di seluruh situs. */
 @theme {
+  --color-page: #fffdf8; /* latar halaman (mode terang) */
   --font-sans: "Nunito Variable", ui-sans-serif, system-ui, sans-serif;
 
   --color-cube-red: #ef4444;
@@ -28,7 +29,7 @@
   }
 
   body {
-    @apply bg-amber-50/40 font-sans text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100;
+    @apply bg-page font-sans text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100;
   }
 }
 
