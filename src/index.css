@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "@fontsource-variable/nunito";
+
+/* Mode gelap dikendalikan oleh class .dark di <html>, bukan otomatis oleh sistem. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Palet: enam warna stiker cube, dipakai sebagai aksen di seluruh situs. */
+@theme {
+  --font-sans: "Nunito Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --color-cube-red: #ef4444;
+  --color-cube-orange: #f97316;
+  --color-cube-yellow: #facc15;
+  --color-cube-green: #22c55e;
+  --color-cube-blue: #3b82f6;
+  --color-cube-white: #f8fafc;
+}
+
+@layer base {
+  /* Scrollbar dan elemen bawaan browser ikut tema. */
+  html {
+    color-scheme: light;
+  }
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-amber-50/40 font-sans text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100;
+  }
+}
+
+/* Paragraf bacaan: rata kiri-kanan, kata panjang dipenggal otomatis supaya tidak ada celah lebar. */
+@utility text-read {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
