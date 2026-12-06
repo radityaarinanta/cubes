@@ -20,6 +20,8 @@
   /* Scrollbar dan elemen bawaan browser ikut tema. */
   html {
     color-scheme: light;
+    /* Sentuhan langsung diproses, tanpa menunggu kemungkinan double-tap zoom. */
+    touch-action: manipulation;
   }
   html.dark {
     color-scheme: dark;

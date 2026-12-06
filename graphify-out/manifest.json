@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "src/components/Layout.tsx": {
-    "mtime": 1796549080.864243,
-    "seen": 1796549141.3937418,
-    "ast_hash": "966f92956d1d2ca9fc2ddc707addef30",
+    "mtime": 1796549935.15169,
+    "seen": 1796549964.2175508,
+    "ast_hash": "64071a878515212b94526920c91f5672",
     "semantic_hash": ""
   },
   "src/i18n/I18nProvider.tsx": {
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "src/index.css": {
-    "mtime": 1796548791.713614,
-    "seen": 1796548866.6856725,
-    "ast_hash": "8eefeb3a9168692b3183e6782dbe00b6",
+    "mtime": 1796549935.1609814,
+    "seen": 1796549964.2175508,
+    "ast_hash": "6b8b017d09fca3a58603ad22b345534a",
     "semantic_hash": ""
   },
   "src/lib/setup.test.ts": {
@@ -270,9 +270,9 @@
     "semantic_hash": ""
   },
   "src/components/AlgModal.tsx": {
-    "mtime": 1796548792.0345986,
-    "seen": 1796548866.6856725,
-    "ast_hash": "f39b6db45feaa681ff179f7a62bcd2ef",
+    "mtime": 1796549935.1586466,
+    "seen": 1796549964.2175508,
+    "ast_hash": "feebe5ec22df363dd3b11249b7b8e65b",
     "semantic_hash": ""
   },
   "src/components/Player3D.tsx": {

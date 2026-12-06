@@ -32,7 +32,7 @@ export default function Layout() {
 
   return (
     <div className="min-h-screen overflow-x-clip">
-      <header className="sticky top-0 z-30 border-b border-slate-200/70 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-950/80">
+      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-950">
         <nav className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-3">
           <NavLink to="/" className="mr-4 flex items-center gap-2 text-xl font-extrabold">
             <Logo />

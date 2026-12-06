@@ -29,7 +29,7 @@ export default function AlgModal({
       onClose={onClose}
       // Klik di luar kotak (pada latar gelap) menutup jendela.
       onClick={(e) => e.target === dialog.current && dialog.current.close()}
-      className="m-auto w-[min(56rem,calc(100%-1.5rem))] rounded-3xl bg-white p-0 text-slate-800 shadow-2xl backdrop:bg-slate-950/60 backdrop:backdrop-blur-sm dark:bg-slate-900 dark:text-slate-100"
+      className="m-auto w-[min(56rem,calc(100%-1.5rem))] rounded-3xl bg-white p-0 text-slate-800 shadow-2xl backdrop:bg-slate-950/70 dark:bg-slate-900 dark:text-slate-100"
     >
       <div className={`h-2 ${accent}`} aria-hidden />
       <div className="p-4 sm:p-6">
