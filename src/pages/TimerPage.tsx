@@ -54,7 +54,9 @@ export default function TimerPage() {
   }, [loadScramble])
 
   useEffect(loadScramble, [loadScramble])
-  useEffect(() => localStorage.setItem(STORAGE_KEY, JSON.stringify(solves)), [solves])
+  useEffect(() => {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(solves))
+  }, [solves])
 
   // --- Alur timer: tahan → siap → lepas = mulai → tekan = berhenti ---------
 

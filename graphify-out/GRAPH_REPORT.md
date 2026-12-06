@@ -1,7 +1,7 @@
 # Graph Report - cubes  (2026-12-06)
 
 ## Corpus Check
-- 66 files · ~21,020 words
+- 66 files · ~21,045 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 1 file(s) not represented in the graph (top: (none) 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4d081893`
+- Built from commit: `fc499836`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -34,8 +34,8 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `useI18n()` - 27 edges
-2. `applyAlg()` - 19 edges
-3. `TimerPage()` - 19 edges
+2. `TimerPage()` - 19 edges
+3. `applyAlg()` - 19 edges
 4. `compilerOptions` - 18 edges
 5. `caseState()` - 16 edges
 6. `solvedCube()` - 15 edges

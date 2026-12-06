@@ -15,7 +15,11 @@ export default function Layout() {
   const header = useRef<HTMLElement>(null)
 
   // Pindah halaman → mulai dari atas (membuka jendela 3D lewat ?case= tidak ikut).
-  useEffect(() => window.scrollTo(0, 0), [pathname])
+  // (Pakai kurung kurawal: di browser baru scrollTo mengembalikan Promise, dan React
+  // akan mengira nilai itu fungsi pembersih lalu crash.)
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
 
   // Tinggi header disimpan di --header-h, supaya elemen lain bisa menempel tepat di bawahnya.
   useEffect(() => {

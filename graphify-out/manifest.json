@@ -24,9 +24,9 @@
     "semantic_hash": ""
   },
   "src/components/Layout.tsx": {
-    "mtime": 1796550180.5352259,
-    "seen": 1796550308.6197498,
-    "ast_hash": "9937c5549c9d38b7ac8ea71202cc0171",
+    "mtime": 1796550457.1349053,
+    "seen": 1796550536.4686944,
+    "ast_hash": "f602e6167d46bcf3cec255d40ae66194",
     "semantic_hash": ""
   },
   "src/i18n/I18nProvider.tsx": {
@@ -84,9 +84,9 @@
     "semantic_hash": ""
   },
   "src/pages/TimerPage.tsx": {
-    "mtime": 1796548291.8191466,
-    "seen": 1796548386.8915312,
-    "ast_hash": "744e4edf3ed780c3bd9990e38d2274a0",
+    "mtime": 1796550457.1349053,
+    "seen": 1796550536.4693081,
+    "ast_hash": "314d4579b29353a34119ec86f1807bb4",
     "semantic_hash": ""
   },
   "tsconfig.app.json": {
